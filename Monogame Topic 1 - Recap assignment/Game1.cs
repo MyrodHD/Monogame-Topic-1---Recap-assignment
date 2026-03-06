@@ -94,13 +94,13 @@ namespace Monogame_Topic_1___Recap_assignment
 
             _spriteBatch.Draw(backgroundTexture, backgroundRect, Color.White);
 
-            _spriteBatch.Draw(programmingLanguage1, programmingRect1, null, Color.White, rotation, new Vector2(programmingLanguage1.Width / 2, programmingLanguage1.Height / 2), SpriteEffects.None, 1f);
+            _spriteBatch.Draw(programmingLanguage1, programmingRect1, null, Color.White * 0.4F, rotation, new Vector2(programmingLanguage1.Width / 2, programmingLanguage1.Height / 2), SpriteEffects.None, 1f);
 
-            _spriteBatch.Draw(programmingLanguage2, programmingRect2, null, Color.White, rotation, new Vector2(programmingLanguage2.Width / 2, programmingLanguage2.Height / 2), SpriteEffects.None, 1f);
+            _spriteBatch.Draw(programmingLanguage2, programmingRect2, null, Color.White * 0.4F, rotation, new Vector2(programmingLanguage2.Width / 2, programmingLanguage2.Height / 2), SpriteEffects.None, 1f);
 
-            _spriteBatch.Draw(programmingLanguage3, programmingRect3, null, Color.White, rotation, new Vector2(programmingLanguage3.Width / 2, programmingLanguage3.Height / 2), SpriteEffects.None, 1f);
+            _spriteBatch.Draw(programmingLanguage3, programmingRect3, null, Color.White * 0.4F, rotation, new Vector2(programmingLanguage3.Width / 2, programmingLanguage3.Height / 2), SpriteEffects.None, 1f);
 
-            _spriteBatch.Draw(programmingLanguage4, programmingRect4, null, Color.White, rotation, new Vector2(programmingLanguage4.Width / 2, programmingLanguage4.Height / 2), SpriteEffects.None, 1f);
+            _spriteBatch.Draw(programmingLanguage4, programmingRect4, null, Color.White * 0.4F, rotation, new Vector2(programmingLanguage4.Width / 2, programmingLanguage4.Height / 2), SpriteEffects.None, 1f);
 
             _spriteBatch.DrawString(computerFont, "Programming is Cool", new Vector2(250,10), Color.White);
 
